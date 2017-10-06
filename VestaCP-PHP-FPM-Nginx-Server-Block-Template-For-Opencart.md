@@ -1,0 +1,1 @@
+Welcome!, this simple template will make you easy to create new nginx server block for opencart based website/store.
